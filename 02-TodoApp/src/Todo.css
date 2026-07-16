@@ -5,7 +5,7 @@
   justify-content: center;
   align-items: center;
   padding: 24px;
-  background-color: #093c5d;
+  background-color: #063b5f;
 }
 
 .todo-card {
@@ -81,7 +81,7 @@
 }
 
 .add-btn:hover {
-  background: #5df8d8;
+  background: #074054;
   color: #093c5d;
 }
 
@@ -89,7 +89,7 @@
 
 .empty-text {
   text-align: center;
-  color: #3b7597;
+  color: #99bdd2;
   padding: 20px;
 }
 
@@ -108,8 +108,8 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #43637e;
-  border: 2px solid #6fd1d7;
+  background: #324e65;
+  border: 2px solid #079cc1d1;
   border-radius: 10px;
   padding: 12px;
 }
@@ -128,12 +128,12 @@
 }
 
 .toggle-btn:hover {
-  border-color: #5df8d8;
+  border-color: #700db1;
 }
 
 .toggle-btn.done {
-  background: #5df8d8;
-  border-color: #5df8d8;
+  background: #043903;
+  border-color: #041750;
   color: #093c5d;
 }
 
