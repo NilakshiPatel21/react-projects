@@ -122,29 +122,6 @@ Example Response
 
 ---
 
-## 💻 How It Works
-
-1. The application fetches a random quote when it loads.
-2. Clicking **New Quote** fetches another random quote.
-3. Clicking the ❤️ button adds the quote to Favorites.
-4. Clicking ❤️ again removes it from Favorites.
-5. Favorite quotes are saved in Local Storage and remain available after refreshing the page.
-6. Quotes can also be removed individually using the delete button.
-
----
-
-## 📷 Screenshots
-
-### Home Screen
-
-![Home Screen](image-1.png)
-
-### Favorites
-
-![Favorites page](image-2.png)
-
----
-
 ## 🎯 Future Improvements
 
 - 🔍 Search favorite quotes
