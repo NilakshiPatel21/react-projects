@@ -2,9 +2,6 @@
 
 A modern React application that fetches random inspirational quotes and lets users save their favorite quotes using the browser's Local Storage.
 
-## 📸 Preview
-![a screenshot of  application](image.png)
-
 ---
 
 ## 🚀 Features
